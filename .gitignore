@@ -1,12 +1,2 @@
-# Dependencies
-node_modules
-
-# Environment variables
 .env
-
-# Build folders
-dist
-build
-
-# Mac files
-.DS_Store
+node_modules
